@@ -1,0 +1,153 @@
+{
+  "jiraId": "SCRUM-18",
+  "summary": "Verify Login Functionality in OrangeHRM HR Management System",
+  "issueType": "Story",
+  "priority": "Medium",
+  "status": "EXECUTED",
+  "assignedTeammate": null,
+  "reviewRound": 1,
+  "approvedArtifact": "test-cases/SCRUM-18-test-cases.md (v1.0)",
+  "testCases": {
+    "total": 23,
+    "executable": 10,
+    "partial": 7,
+    "blocked": 6
+  },
+  "jiraPublished": {
+    "count": 17,
+    "keys": "SCRUM-36..SCRUM-52",
+    "evidence": "reports/SCRUM-18-jira-publish.json",
+    "previousKeys": "SCRUM-19..SCRUM-35 (deleted in Jira)"
+  },
+  "openQuestionsForPO": [
+    "Q-01 shared public demo site",
+    "Q-03 invalid-username vs invalid-password error (enumeration risk)",
+    "Q-04 dashboard identifier",
+    "Q-05 module list",
+    "Q-12/Q-13 behaviour after logout"
+  ],
+  "history": [
+    {
+      "timestamp": "2026-12-02T14:21:00+10:30",
+      "status": "NEW",
+      "actor": "User",
+      "note": "User selected SCRUM-18 (authorizes publishing its approved test cases)."
+    },
+    {
+      "timestamp": "2026-12-02T14:21:00+10:30",
+      "status": "NEW",
+      "actor": "QA Team Lead",
+      "note": "Story retrieved read-only and saved to stories/SCRUM-18.md (credentials not copied)."
+    },
+    {
+      "timestamp": "2026-12-02T14:22:00+10:30",
+      "status": "TEST_CASES_IN_PROGRESS",
+      "actor": "QA Team Lead",
+      "note": "Assigned to qa-engineer."
+    },
+    {
+      "timestamp": "2026-12-02T14:26:00+10:30",
+      "status": "TEST_CASES_REVIEW",
+      "actor": "qa-engineer",
+      "note": "Submitted v1.0: 23 cases (10 executable, 7 partial, 6 blocked)."
+    },
+    {
+      "timestamp": "2026-12-02T14:29:00+10:30",
+      "status": "TEST_CASES_APPROVED",
+      "actor": "QA Team Lead",
+      "note": "Review round 1 PASS. Evidence: reviews/SCRUM-18-test-case-review-r1.md."
+    },
+    {
+      "timestamp": "2026-12-02T14:30:49+10:30",
+      "status": "PUBLISHED_TO_JIRA",
+      "actor": "QA Team Lead",
+      "note": "17 Tasks created (SCRUM-19..SCRUM-35), each linked Relates to SCRUM-18. Blocked cases not published."
+    },
+    {
+      "timestamp": "2026-12-02T14:31:30+10:30",
+      "status": "COMPLETE",
+      "actor": "QA Team Lead",
+      "note": "Verified by read-back (17 linked; story unchanged; no credential leak). Waiting for user's next instruction."
+    },
+    {
+      "timestamp": "2026-12-02T21:34:30+10:30",
+      "status": "COMPLETE",
+      "actor": "User",
+      "note": "Instruction: start automation for SCRUM-18 (new workflow Stages 7-12)."
+    },
+    {
+      "timestamp": "2026-12-02T21:34:40+10:30",
+      "status": "COMPLETE",
+      "actor": "QA Team Lead",
+      "note": "BLOCKED before Stage 7: Jira read shows project SCRUM now contains only SCRUM-18. Test case issues SCRUM-19..SCRUM-35 (and SCRUM-1..17) were deleted outside this session. Automation requires published test cases; awaiting user decision (re-publish or not)."
+    },
+    {
+      "timestamp": "2026-12-02T21:36:00+10:30",
+      "status": "COMPLETE",
+      "actor": "User",
+      "note": "Decision: \"Re-publish, then automate\"."
+    },
+    {
+      "timestamp": "2026-12-02T21:41:08+10:30",
+      "status": "PUBLISHED_TO_JIRA",
+      "actor": "QA Team Lead",
+      "note": "Duplicate check 0. Re-created 17 Tasks SCRUM-36..SCRUM-52, each linked Relates to SCRUM-18. Verified by read-back (17 linked; story unchanged; no credentials). Block cleared."
+    },
+    {
+      "timestamp": "2026-12-02T21:43:00+10:30",
+      "status": "AUTOMATION_IN_PROGRESS",
+      "actor": "QA Team Lead",
+      "note": "Assignment written (17 keys SCRUM-36..52, 1:1). Assigned to playwright-engineer: first framework build (POM + data-driven) with SCRUM-4 migration, plus SCRUM-18 tests."
+    },
+    {
+      "timestamp": "2026-12-02T21:57:00+10:30",
+      "status": "AUTOMATION_REVIEW",
+      "actor": "playwright-engineer",
+      "note": "Submitted: framework (POM, fixtures, data-driven, env config, 4 reporters), SCRUM-4 migrated, 17 SCRUM-18 tests. tsc OK, --list 30 tests."
+    },
+    {
+      "timestamp": "2026-12-02T21:58:20+10:30",
+      "status": "AUTOMATION_APPROVED",
+      "actor": "QA Team Lead",
+      "note": "Review r1 PASS after independent re-run (tsc exit 0; --list 17 + 13; no skip/only/fixme/waitForTimeout; no credentials). Execution awaits user OK for Chromium v1255 download and automation/.env."
+    },
+    {
+      "timestamp": "2026-12-02T21:59:30+10:30",
+      "status": "AUTOMATION_APPROVED",
+      "actor": "QA Team Lead",
+      "note": "User approved the download; Playwright Chromium v1255 installed. automation/.env created from the template."
+    },
+    {
+      "timestamp": "2026-12-02T22:24:40+10:30",
+      "status": "TEST_EXECUTION_IN_PROGRESS",
+      "actor": "QA Team Lead",
+      "note": "User saved credentials in automation/.env (checked set, values not read). Instructed playwright-engineer to run npx playwright test tests/SCRUM-18."
+    },
+    {
+      "timestamp": "2026-12-02T22:29:40+10:30",
+      "status": "TEST_EXECUTION_IN_PROGRESS",
+      "actor": "playwright-engineer",
+      "note": "Ran npx playwright test tests/SCRUM-18 once: 17 passed, 0 failed, 0 skipped, 242 s. Execution report written."
+    },
+    {
+      "timestamp": "2026-12-02T22:31:41+10:30",
+      "status": "EXECUTED",
+      "actor": "QA Team Lead",
+      "note": "Verified against raw results (junit tests=17 failures=0; results.json expected=17 unexpected=0 flaky=0; 17 unique keys). Independent credential scan of 5 artifacts: 0 hits. TBC observations match annotations."
+    }
+  ],
+  "automationAssignment": "reports/SCRUM-18-automation-assignment.md",
+  "automationReviewRounds": 1,
+  "automationReview": "reviews/SCRUM-18-automation-review-r1.md",
+  "execution": {
+    "report": "reports/SCRUM-18-execution-report.md",
+    "html": "automation/playwright-report/index.html",
+    "junit": "automation/reports/raw/junit.xml",
+    "json": "automation/reports/raw/results.json",
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "flaky": 0,
+    "productDefects": 0
+  }
+}

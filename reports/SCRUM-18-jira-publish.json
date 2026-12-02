@@ -1,0 +1,161 @@
+{
+  "jiraId": "SCRUM-18",
+  "design": "docs/jira-publishing-design.md (Task + Relates link)",
+  "sourceArtifact": "test-cases/SCRUM-18-test-cases.md v1.0",
+  "approvalEvidence": "reviews/SCRUM-18-test-case-review-r1.md",
+  "authorizedBy": "User selected SCRUM-18 (original publish 14:30); re-publish instructed in chat: \"Re-publish, then automate\" (2026-12-02 21:36)",
+  "publishedBy": "QA Team Lead",
+  "date": "2026-12-02",
+  "duplicateCheck": "Before re-publish: JQL project = SCRUM AND (labels = SCRUM-18 OR summary ~ \"TC-SCRUM18\") returned 0 issues",
+  "issues": [
+    {
+      "testCaseId": "TC-SCRUM18-001",
+      "jiraKey": "SCRUM-36",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-19"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-002",
+      "jiraKey": "SCRUM-37",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-20"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-003",
+      "jiraKey": "SCRUM-38",
+      "priority": "High",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-21"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-008",
+      "jiraKey": "SCRUM-39",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-22"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-009",
+      "jiraKey": "SCRUM-40",
+      "priority": "High",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-23"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-010",
+      "jiraKey": "SCRUM-41",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-24"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-011",
+      "jiraKey": "SCRUM-42",
+      "priority": "Medium",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-25"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-012",
+      "jiraKey": "SCRUM-43",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-26"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-013",
+      "jiraKey": "SCRUM-44",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-27"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-014",
+      "jiraKey": "SCRUM-45",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-28"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-015",
+      "jiraKey": "SCRUM-46",
+      "priority": "High",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-29"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-016",
+      "jiraKey": "SCRUM-47",
+      "priority": "Medium",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-30"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-017",
+      "jiraKey": "SCRUM-48",
+      "priority": "Medium",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-31"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-018",
+      "jiraKey": "SCRUM-49",
+      "priority": "Medium",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-32"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-019",
+      "jiraKey": "SCRUM-50",
+      "priority": "Medium",
+      "exec": "exec-partial",
+      "previousKey": "SCRUM-33"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-020",
+      "jiraKey": "SCRUM-51",
+      "priority": "High",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-34"
+    },
+    {
+      "testCaseId": "TC-SCRUM18-021",
+      "jiraKey": "SCRUM-52",
+      "priority": "Medium",
+      "exec": "exec-full",
+      "previousKey": "SCRUM-35"
+    }
+  ],
+  "commonFields": {
+    "issueType": "Task",
+    "labels": [
+      "test-case",
+      "SCRUM-18",
+      "exec-full|exec-partial"
+    ],
+    "assignee": "project owner (only assignable user)",
+    "link": "Relates -> SCRUM-18"
+  },
+  "verification": [
+    "JQL issue in linkedIssues(\"SCRUM-18\") AND labels = test-case AND labels = SCRUM-18 -> 17 (SCRUM-36..SCRUM-52), all Task, labels and priorities match",
+    "SCRUM-18 after re-publish: status To Do, priority Medium, labels none, assignee none, comments 0 (unchanged); 17 Relates links",
+    "Descriptions use <ORANGEHRM_USERNAME>/<ORANGEHRM_PASSWORD> placeholders only (no credentials)"
+  ],
+  "notPublished": {
+    "blocked": [
+      "TC-SCRUM18-004",
+      "TC-SCRUM18-005",
+      "TC-SCRUM18-006",
+      "TC-SCRUM18-007",
+      "TC-SCRUM18-022",
+      "TC-SCRUM18-023"
+    ]
+  },
+  "republished": {
+    "at": "2026-12-02T21:41:08+10:30",
+    "reason": "Original Tasks SCRUM-19..SCRUM-35 were deleted from Jira outside this session (found 21:34). Same approved content re-created; each description notes the deleted original key.",
+    "previousKeys": "SCRUM-19..SCRUM-35 (deleted)"
+  }
+}

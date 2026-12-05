@@ -1,0 +1,18 @@
+{
+  "story": "SCRUM-4",
+  "source": "test-cases/SCRUM-4-test-cases.md v1.1 (Lead-approved)",
+  "env": {
+    "loginPath": "SCRUM4_LOGIN_PATH",
+    "userEmail": "SCRUM4_USER_EMAIL",
+    "userPassword": "SCRUM4_USER_PASSWORD",
+    "unregisteredEmail": "SCRUM4_UNREGISTERED_EMAIL",
+    "dashboardUrlPattern": "SCRUM4_DASHBOARD_URL_PATTERN"
+  },
+  "values": {
+    "wrongPassword": "WrongPass#123",
+    "anyPassword": "AnyPass#123",
+    "maskingPassword": "Abc123!@#",
+    "threeSpaces": "   ",
+    "emailWithoutAt": "userexample.com"
+  }
+}

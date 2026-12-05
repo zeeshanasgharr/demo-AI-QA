@@ -1,0 +1,21 @@
+{
+  "name": "qa-agent-team-automation",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Shared Playwright + TypeScript framework (POM, fixtures, data-driven) for the QA team's Jira stories (SCRUM-4, SCRUM-18)",
+  "scripts": {
+    "test": "playwright test",
+    "test:story": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "list": "playwright test --list",
+    "report": "playwright show-report playwright-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}

@@ -1,0 +1,8 @@
+# Never commit secrets, dependencies or run output
+.env
+**/.env
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+automation/reports/raw/

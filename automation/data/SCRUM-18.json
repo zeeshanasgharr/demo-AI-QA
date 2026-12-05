@@ -1,0 +1,114 @@
+{
+  "story": "SCRUM-18",
+  "source": "test-cases/SCRUM-18-test-cases.md v1.0 (approved in reviews/SCRUM-18-test-case-review-r1.md)",
+  "env": {
+    "username": "ORANGEHRM_USERNAME",
+    "password": "ORANGEHRM_PASSWORD"
+  },
+  "values": {
+    "empty": "",
+    "invalidUsername": "InvalidUser_SCRUM18",
+    "invalidPassword": "WrongPass#123",
+    "sqlInjection": "' OR '1'='1' --",
+    "threeSpaces": "   "
+  },
+  "serverErrorPatterns": [
+    "SQLSTATE",
+    "SQL syntax",
+    "syntax error",
+    "PDOException",
+    "Doctrine\\\\DBAL",
+    "\\bmysqli?_",
+    "\\bORA-\\d{5}\\b",
+    "Stack trace",
+    "Traceback \\(most recent call last\\)",
+    "Fatal error",
+    "Uncaught \\w*(Exception|Error)",
+    "\\bException\\b",
+    "Internal Server Error",
+    "\\bat [\\w$.<>]+ \\([^)]*:\\d+:\\d+\\)",
+    "#\\d+ \\S+\\.php\\(\\d+\\)"
+  ],
+  "invalidCredentials": [
+    {
+      "jira": "SCRUM-39",
+      "testcase": "TC-SCRUM18-008",
+      "ac": "AC7, AC5",
+      "scenario": "Invalid (non-existent) username with the valid password shows an error and does not log the user in",
+      "username": { "value": "invalidUsername" },
+      "password": { "credential": "password" },
+      "tbc": ["ER1 (Q-03): error message text observed; recorded only, never asserted"]
+    },
+    {
+      "jira": "SCRUM-40",
+      "testcase": "TC-SCRUM18-009",
+      "ac": "AC7, AC5",
+      "scenario": "Valid username with an invalid password shows an error and does not log the user in",
+      "username": { "credential": "username" },
+      "password": { "value": "invalidPassword" },
+      "tbc": [
+        "ER4 (Q-03): whether the error text is identical to the text recorded for an invalid username (TC-SCRUM18-008 / SCRUM-39); recorded only"
+      ]
+    },
+    {
+      "jira": "SCRUM-41",
+      "testcase": "TC-SCRUM18-010",
+      "ac": "AC7",
+      "scenario": "Both username and password invalid",
+      "username": { "value": "invalidUsername" },
+      "password": { "value": "invalidPassword" },
+      "tbc": []
+    }
+  ],
+  "emptyField": [
+    {
+      "jira": "SCRUM-44",
+      "testcase": "TC-SCRUM18-013",
+      "ac": "AC8",
+      "scenario": "Username left empty, valid password entered",
+      "username": { "value": "empty" },
+      "password": { "credential": "password" },
+      "validatedField": "identifier",
+      "tbc": ["ER1 (Q-09): validation message text observed; recorded only, never asserted"]
+    },
+    {
+      "jira": "SCRUM-45",
+      "testcase": "TC-SCRUM18-014",
+      "ac": "AC8",
+      "scenario": "Valid username entered, Password left empty",
+      "username": { "credential": "username" },
+      "password": { "value": "empty" },
+      "validatedField": "password",
+      "tbc": ["ER1 (Q-09): validation message text observed; recorded only, never asserted"]
+    }
+  ],
+  "whitespaceOnly": [
+    {
+      "jira": "SCRUM-47",
+      "testcase": "TC-SCRUM18-016",
+      "ac": "AC8, AC7",
+      "scenario": "Username contains only whitespace, valid password entered",
+      "username": { "value": "threeSpaces" },
+      "password": { "credential": "password" },
+      "tbc": ["ER3 (Q-10): whether the message is the AC8 validation message or the AC7 error message; recorded only"]
+    },
+    {
+      "jira": "SCRUM-48",
+      "testcase": "TC-SCRUM18-017",
+      "ac": "AC8, AC7",
+      "scenario": "Valid username entered, Password contains only whitespace",
+      "username": { "credential": "username" },
+      "password": { "value": "threeSpaces" },
+      "tbc": ["ER3 (Q-10): whether the message is the AC8 validation message or the AC7 error message; recorded only"]
+    },
+    {
+      "jira": "SCRUM-49",
+      "testcase": "TC-SCRUM18-018",
+      "ac": "AC8, AC7",
+      "scenario": "Both Username and Password contain only whitespace",
+      "username": { "value": "threeSpaces" },
+      "password": { "value": "threeSpaces" },
+      "tbc": ["ER3 (Q-10): which message(s) are shown and for which field(s); recorded only"]
+    }
+  ]
+}
